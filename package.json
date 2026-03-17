@@ -1,0 +1,27 @@
+{
+  "name": "bg-remover-tool",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "axios": "^1.13.6",
+    "file-saver": "^2.0.5",
+    "lucide-react": "^0.469.0",
+    "next": "14.2.25",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwindcss": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}
